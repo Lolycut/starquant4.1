@@ -73,8 +73,8 @@
     "XRP-USD": "2026-12-05 22:00:00+00:00",
     "ADA-USD": "2026-12-05 22:00:00+00:00"
   },
-  "n_runs": 278,
-  "daily_date": "2026-12-05",
-  "daily_start_equity": 0.959751234782504,
+  "n_runs": 279,
+  "daily_date": "2026-12-06",
+  "daily_start_equity": 0.957172163733476,
   "dd_halted": false
 }
